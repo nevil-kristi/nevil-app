@@ -1,0 +1,65 @@
+.user-list {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.user-list-container {
+  padding: 0 25px;
+}
+
+.show-users {
+  margin-right: 20px;
+}
+.user-card {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #d3d3d359;
+  width: 100%;
+  flex-direction: column;
+  @media (max-width: 768px) {
+    width: 100%;
+    align-items: flex-start;
+    min-height: 50px;
+  }
+}
+.user-name {
+  font-size: 16px;
+  font-weight: 500;
+}
+.user-name span {
+  font-weight: 600;
+}
+.user-role {
+  font-size: 16px;
+  font-weight: 500;
+}
+.user-role span {
+  font-weight: 600;
+}
+.clear-filters-button {
+  background-color: transparent;
+  color: #1869ac;
+  border: none;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.user-list-filter-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-list-filter-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
